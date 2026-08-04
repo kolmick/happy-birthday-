@@ -1,0 +1,554 @@
+@keyframes fadeIn{
+
+0%{
+
+opacity:0;
+
+}
+
+100%{
+
+opacity:1;
+
+}
+
+}
+
+@keyframes fadeOut{
+
+0%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:
+translateY(60px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+@keyframes fadeDown{
+
+0%{
+
+opacity:0;
+
+transform:
+translateY(-60px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+@keyframes slideLeft{
+
+0%{
+
+opacity:0;
+
+transform:
+translateX(80px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateX(0);
+
+}
+
+}
+
+@keyframes slideRight{
+
+0%{
+
+opacity:0;
+
+transform:
+translateX(-80px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateX(0);
+
+}
+
+}
+
+@keyframes floating{
+
+0%{
+
+transform:
+translateY(0);
+
+}
+
+50%{
+
+transform:
+translateY(-18px);
+
+}
+
+100%{
+
+transform:
+translateY(0);
+
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+@keyframes glow{
+
+0%{
+
+box-shadow:
+
+0 0 0 rgba(255,255,255,0),
+
+0 0 25px rgba(77,141,255,.18);
+
+}
+
+50%{
+
+box-shadow:
+
+0 0 35px rgba(77,141,255,.45),
+
+0 0 70px rgba(123,97,255,.25);
+
+}
+
+100%{
+
+box-shadow:
+
+0 0 0 rgba(255,255,255,0),
+
+0 0 25px rgba(77,141,255,.18);
+
+}
+
+}
+@keyframes loaderOut{
+
+0%{
+
+opacity:1;
+visibility:visible;
+
+}
+
+100%{
+
+opacity:0;
+visibility:hidden;
+
+}
+
+}
+
+@keyframes blurFloat{
+
+0%{
+
+transform:
+translateY(0)
+scale(1);
+
+}
+
+50%{
+
+transform:
+translateY(-30px)
+scale(1.08);
+
+}
+
+100%{
+
+transform:
+translateY(0)
+scale(1);
+
+}
+
+}
+
+@keyframes buttonPress{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(.96);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+@keyframes typingCursor{
+
+0%{
+
+border-color:rgba(255,255,255,0);
+
+}
+
+50%{
+
+border-color:#ffffff;
+
+}
+
+100%{
+
+border-color:rgba(255,255,255,0);
+
+}
+
+}
+
+.loader-logo{
+
+animation:
+
+pulse 2s ease-in-out infinite,
+
+glow 3s ease-in-out infinite;
+
+}
+
+.primary-button{
+
+animation:
+
+glow 5s ease-in-out infinite,
+
+gradientMove 8s linear infinite;
+
+}
+
+.nav-button{
+
+transition:
+
+transform .25s,
+
+opacity .25s,
+
+background .25s,
+
+box-shadow .25s;
+
+}
+
+.nav-button:hover{
+
+transform:translateY(-2px);
+
+box-shadow:
+
+0 18px 40px rgba(0,0,0,.25);
+
+}
+
+.nav-button:active{
+
+animation:
+
+buttonPress .25s;
+
+}
+
+.typing-box{
+
+border-left:2px solid #ffffff;
+
+animation:
+
+typingCursor .8s infinite;
+
+}
+
+.page.active .glass-card{
+
+animation:
+
+fadeUp .7s cubic-bezier(.22,1,.36,1);
+
+}
+
+.blur-circle{
+
+animation:
+
+blurFloat 12s ease-in-out infinite;
+
+}
+
+.float{
+
+animation:
+
+floating 6s ease-in-out infinite;
+
+}
+
+.fade-in{
+
+animation:
+
+fadeIn .7s ease both;
+
+}
+
+.fade-out{
+
+animation:
+
+fadeOut .5s ease both;
+
+}
+
+.slide-left{
+
+animation:
+
+slideLeft .7s cubic-bezier(.22,1,.36,1);
+
+}
+
+.slide-right{
+
+animation:
+
+slideRight .7s cubic-bezier(.22,1,.36,1);
+
+}
+.reveal{
+
+opacity:0;
+
+transform:
+translateY(60px);
+
+transition:
+
+opacity .8s ease,
+
+transform .8s ease;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+.hidden{
+
+display:none !important;
+
+}
+
+.visible{
+
+display:block;
+
+}
+
+.scale-in{
+
+animation:
+
+pulse .5s ease;
+
+}
+
+.rotate{
+
+animation:
+
+floating 8s ease-in-out infinite;
+
+}
+
+.no-pointer{
+
+pointer-events:none;
+
+}
+
+.pointer{
+
+pointer-events:auto;
+
+}
+
+.fast{
+
+transition:.25s ease;
+
+}
+
+.normal{
+
+transition:.5s ease;
+
+}
+
+.slow{
+
+transition:.8s ease;
+
+}
+
+.delay-1{
+
+animation-delay:.1s;
+
+}
+
+.delay-2{
+
+animation-delay:.2s;
+
+}
+
+.delay-3{
+
+animation-delay:.3s;
+
+}
+
+.delay-4{
+
+animation-delay:.4s;
+
+}
+
+.delay-5{
+
+animation-delay:.5s;
+
+}
+
+@media (prefers-reduced-motion:reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto !important;
+
+}
+
+}
